@@ -2,6 +2,8 @@
   <img src="assets/logo-horizontal.png" alt="OpenMAIC" width="420"/>
 </p> -->
 
+<p align="center"> Prueba para HB de David P </p>
+
 <p align="center">
   <a href="https://open.maic.chat/tagi?ref=github"><img src="assets/tagi-season-banner.png" alt="TAGI Learning Season: Towards Artificial General Intelligence, an open course by Prof. Zhiyuan Liu, Dec 1–31" width="680"/></a>
 </p>
